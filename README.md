@@ -8,9 +8,11 @@ This approach combine several established software development practices:
 - **Human-in-the-loop development** - requiring human review before proceeding to the next increment.
 - **Specification-driven development** - defining expected behavior and acceptance criteria before implementation.
 
-I call this approach **Backlog-Driven AI Development (BDAD)**. This is a proposed name, not an established industry methodology.
+I call this approach **Backlog-Driven AI Development (BDAD)**. The name is a proposal and does not represent an established industry methodology.
 
-The primary objective is to control the volume and complexity of AI-generated changes rather than maximize the speed of code generation.
+The primary objective is to control the volume and complexity of AI-generated changes while treating code generation speed as a secondary consideration.
+
+BDAD is particularly well suited to a single, highly skilled developer working in a single repository and exercising careful oversight of AI-generated changes. The intended outcome is consistently high-quality code delivered at a sustainable, moderate pace.
 
 The approach requires only two core Markdown files:
 
@@ -80,7 +82,7 @@ When implementing a task:
 
 If a task is too large to review effectively, propose splitting it into smaller tasks before implementation.
 
-With these rules, you can switch between Codex, Claude Code and other coding agents while maintaining a consistent development process, provided each agent is configured to read these instructions.
+With these rules, you can switch between Codex, Claude Code, Google Antigravity, GitHub Copilot and other coding agents while maintaining a consistent development process, provided each agent is configured to read these instructions.
 
 ## Task Granularity
 
@@ -118,7 +120,7 @@ Once the backlog and instructions are established, your prompts can become extre
 
 ### Implementation
 
-> Implement TASK-004 according to BACKLOG.md and AGENTS.md.
+> Implement T-20261207-Implement-Graceful-Shutdown according to BACKLOG.md and AGENTS.md.
 
 ### Review
 
@@ -126,7 +128,7 @@ Once the backlog and instructions are established, your prompts can become extre
 
 ### Approval
 
-> The implementation is approved. Mark TASK-004 as completed.
+> The implementation is approved. Mark T-20261207-Implement-Graceful-Shutdown as completed.
 
 ### Continuation
 
